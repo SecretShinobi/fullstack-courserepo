@@ -1,0 +1,25 @@
+{
+  "name": "phonebook",
+  "version": "1.0.0",
+  "description": "implementation of fso part 3 exercises",
+  "homepage": "https://github.com/SecretShinobi/fullstack-courserepo#readme",
+  "bugs": {
+    "url": "https://github.com/SecretShinobi/fullstack-courserepo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SecretShinobi/fullstack-courserepo.git"
+  },
+  "author": "Marc Gabriel Lunar",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
